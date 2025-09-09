@@ -1,0 +1,1 @@
+# CRM-Application-for-Jewel-Management---Developer--NM2025TMID24189
